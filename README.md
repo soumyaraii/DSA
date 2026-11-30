@@ -9,6 +9,7 @@
 | [0039-combination-sum](https://github.com/soumyaraii/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/soumyaraii/DSA/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/soumyaraii/DSA/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/soumyaraii/DSA/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/soumyaraii/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/soumyaraii/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/soumyaraii/DSA/tree/master/0075-sort-colors) |
@@ -62,6 +63,7 @@
 | [0022-generate-parentheses](https://github.com/soumyaraii/DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/soumyaraii/DSA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/soumyaraii/DSA/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/soumyaraii/DSA/tree/master/0046-permutations) |
 | [0052-n-queens-ii](https://github.com/soumyaraii/DSA/tree/master/0052-n-queens-ii) |
 | [0216-combination-sum-iii](https://github.com/soumyaraii/DSA/tree/master/0216-combination-sum-iii) |
 ## Math
