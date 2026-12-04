@@ -37,6 +37,7 @@
 | [0229-majority-element-ii](https://github.com/soumyaraii/DSA/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/soumyaraii/DSA/tree/master/0239-sliding-window-maximum) |
 | [0287-find-the-duplicate-number](https://github.com/soumyaraii/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/soumyaraii/DSA/tree/master/0322-coin-change) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/soumyaraii/DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0377-combination-sum-iv](https://github.com/soumyaraii/DSA/tree/master/0377-combination-sum-iv) |
 | [0475-heaters](https://github.com/soumyaraii/DSA/tree/master/0475-heaters) |
@@ -419,6 +420,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/soumyaraii/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/soumyaraii/DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/soumyaraii/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0322-coin-change](https://github.com/soumyaraii/DSA/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/soumyaraii/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/soumyaraii/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/soumyaraii/DSA/tree/master/2596-check-knight-tour-configuration) |
@@ -436,6 +438,7 @@
 | [0152-maximum-product-subarray](https://github.com/soumyaraii/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/soumyaraii/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/soumyaraii/DSA/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/soumyaraii/DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/soumyaraii/DSA/tree/master/0377-combination-sum-iv) |
 | [0509-fibonacci-number](https://github.com/soumyaraii/DSA/tree/master/0509-fibonacci-number) |
 | [0907-sum-of-subarray-minimums](https://github.com/soumyaraii/DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -565,4 +568,12 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/soumyaraii/DSA/tree/master/0037-sudoku-solver) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/soumyaraii/DSA/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/soumyaraii/DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
