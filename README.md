@@ -103,6 +103,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/soumyaraii/DSA/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/soumyaraii/DSA/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/soumyaraii/DSA/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/soumyaraii/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/soumyaraii/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0475-heaters](https://github.com/soumyaraii/DSA/tree/master/0475-heaters) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/soumyaraii/DSA/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
@@ -591,4 +592,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/soumyaraii/DSA/tree/master/0322-coin-change) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/soumyaraii/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
