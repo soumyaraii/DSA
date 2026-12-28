@@ -47,6 +47,7 @@
 | [0496-next-greater-element-i](https://github.com/soumyaraii/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/soumyaraii/DSA/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/soumyaraii/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/soumyaraii/DSA/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/soumyaraii/DSA/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/soumyaraii/DSA/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/soumyaraii/DSA/tree/master/0641-design-circular-deque) |
@@ -325,6 +326,7 @@
 | [0229-majority-element-ii](https://github.com/soumyaraii/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/soumyaraii/DSA/tree/master/0242-valid-anagram) |
 | [0475-heaters](https://github.com/soumyaraii/DSA/tree/master/0475-heaters) |
+| [0561-array-partition](https://github.com/soumyaraii/DSA/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/soumyaraii/DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/soumyaraii/DSA/tree/master/0692-top-k-frequent-words) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/soumyaraii/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -520,6 +522,7 @@
 | [0044-wildcard-matching](https://github.com/soumyaraii/DSA/tree/master/0044-wildcard-matching) |
 | [0134-gas-station](https://github.com/soumyaraii/DSA/tree/master/0134-gas-station) |
 | [0402-remove-k-digits](https://github.com/soumyaraii/DSA/tree/master/0402-remove-k-digits) |
+| [0561-array-partition](https://github.com/soumyaraii/DSA/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/soumyaraii/DSA/tree/master/0621-task-scheduler) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -596,4 +599,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/soumyaraii/DSA/tree/master/0278-first-bad-version) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/soumyaraii/DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
