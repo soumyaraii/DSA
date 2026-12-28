@@ -69,6 +69,7 @@
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/soumyaraii/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2073-time-needed-to-buy-tickets](https://github.com/soumyaraii/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2596-check-knight-tour-configuration](https://github.com/soumyaraii/DSA/tree/master/2596-check-knight-tour-configuration) |
+| [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/soumyaraii/DSA/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 ## Backtracking
 |  |
 | ------- |
@@ -93,6 +94,7 @@
 | [0258-add-digits](https://github.com/soumyaraii/DSA/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/soumyaraii/DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/soumyaraii/DSA/tree/master/0509-fibonacci-number) |
+| [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/soumyaraii/DSA/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 ## Binary Search
 |  |
 | ------- |
@@ -524,6 +526,7 @@
 | [0402-remove-k-digits](https://github.com/soumyaraii/DSA/tree/master/0402-remove-k-digits) |
 | [0561-array-partition](https://github.com/soumyaraii/DSA/tree/master/0561-array-partition) |
 | [0621-task-scheduler](https://github.com/soumyaraii/DSA/tree/master/0621-task-scheduler) |
+| [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/soumyaraii/DSA/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -567,6 +570,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/soumyaraii/DSA/tree/master/0258-add-digits) |
+| [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/soumyaraii/DSA/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 ## Brute-Force Search
 |  |
 | ------- |
