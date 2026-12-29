@@ -69,6 +69,7 @@
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/soumyaraii/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/soumyaraii/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2073-time-needed-to-buy-tickets](https://github.com/soumyaraii/DSA/tree/master/2073-time-needed-to-buy-tickets) |
+| [2364-count-number-of-bad-pairs](https://github.com/soumyaraii/DSA/tree/master/2364-count-number-of-bad-pairs) |
 | [2596-check-knight-tour-configuration](https://github.com/soumyaraii/DSA/tree/master/2596-check-knight-tour-configuration) |
 | [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/soumyaraii/DSA/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 ## Backtracking
@@ -95,6 +96,7 @@
 | [0258-add-digits](https://github.com/soumyaraii/DSA/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/soumyaraii/DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/soumyaraii/DSA/tree/master/0509-fibonacci-number) |
+| [2364-count-number-of-bad-pairs](https://github.com/soumyaraii/DSA/tree/master/2364-count-number-of-bad-pairs) |
 | [3326-minimum-division-operations-to-make-array-non-decreasing](https://github.com/soumyaraii/DSA/tree/master/3326-minimum-division-operations-to-make-array-non-decreasing) |
 ## Binary Search
 |  |
@@ -200,6 +202,7 @@
 | [0692-top-k-frequent-words](https://github.com/soumyaraii/DSA/tree/master/0692-top-k-frequent-words) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/soumyaraii/DSA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/soumyaraii/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2364-count-number-of-bad-pairs](https://github.com/soumyaraii/DSA/tree/master/2364-count-number-of-bad-pairs) |
 ## Stack
 |  |
 | ------- |
@@ -521,6 +524,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/soumyaraii/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0621-task-scheduler](https://github.com/soumyaraii/DSA/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/soumyaraii/DSA/tree/master/0692-top-k-frequent-words) |
+| [2364-count-number-of-bad-pairs](https://github.com/soumyaraii/DSA/tree/master/2364-count-number-of-bad-pairs) |
 ## Greedy
 |  |
 | ------- |
