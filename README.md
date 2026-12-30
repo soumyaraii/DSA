@@ -43,6 +43,7 @@
 | [0322-coin-change](https://github.com/soumyaraii/DSA/tree/master/0322-coin-change) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/soumyaraii/DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0377-combination-sum-iv](https://github.com/soumyaraii/DSA/tree/master/0377-combination-sum-iv) |
+| [0454-4sum-ii](https://github.com/soumyaraii/DSA/tree/master/0454-4sum-ii) |
 | [0475-heaters](https://github.com/soumyaraii/DSA/tree/master/0475-heaters) |
 | [0496-next-greater-element-i](https://github.com/soumyaraii/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/soumyaraii/DSA/tree/master/0503-next-greater-element-ii) |
@@ -197,6 +198,7 @@
 | [0229-majority-element-ii](https://github.com/soumyaraii/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/soumyaraii/DSA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/soumyaraii/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0454-4sum-ii](https://github.com/soumyaraii/DSA/tree/master/0454-4sum-ii) |
 | [0496-next-greater-element-i](https://github.com/soumyaraii/DSA/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/soumyaraii/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/soumyaraii/DSA/tree/master/0560-subarray-sum-equals-k) |
